@@ -1,0 +1,10 @@
+budget,prior_variant,src17_delta_ba_pp,src17_delta_lop_pp,src17_harm_pct,brier_score,logloss,threshold_regret_pp,posterior_hf_energy,total_prior_variance,source_reference
+4,Matern-3/2,4.709,-0.196,14.95,0.2171,0.6246,7.46,0.206,1.315014,"Fixed-feedback matched-prior suite (Online Resource 1, Table S11)"
+4,Flat (Matched-Total),4.601,-0.163,15.19,0.2158,0.6222,7.6,1.459,1.315014,"Fixed-feedback matched-prior suite (Online Resource 1, Table S11)"
+4,Flat (Matched-1st),4.524,0.191,13.88,0.2202,0.6319,7.68,5.223,6.0,"Fixed-feedback matched-prior suite (Online Resource 1, Table S11)"
+8,Matern-3/2,5.122,0.21,13.45,0.1875,0.5561,7.08,0.183,1.315014,"Fixed-feedback matched-prior suite (Online Resource 1, Table S11)"
+8,Flat (Matched-Total),5.15,0.479,14.17,0.1908,0.5632,7.07,1.267,1.315014,"Fixed-feedback matched-prior suite (Online Resource 1, Table S11)"
+8,Flat (Matched-1st),4.92,0.513,14.65,0.1969,0.5782,7.3,3.777,6.0,"Fixed-feedback matched-prior suite (Online Resource 1, Table S11)"
+16,Matern-3/2,5.342,0.594,12.32,0.1911,0.5597,6.93,0.205,1.315014,"Fixed-feedback matched-prior suite (Online Resource 1, Table S11)"
+16,Flat (Matched-Total),5.286,0.684,12.08,0.1953,0.5695,6.99,1.286,1.315014,"Fixed-feedback matched-prior suite (Online Resource 1, Table S11)"
+16,Flat (Matched-1st),5.139,0.742,12.3,0.2011,0.5841,7.14,3.498,6.0,"Fixed-feedback matched-prior suite (Online Resource 1, Table S11)"

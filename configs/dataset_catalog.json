@@ -1,0 +1,163 @@
+{
+  "description": "Official provenance, citations, upstream license notes, and frozen detector mappings for the 9 benchmark datasets (19 physical sources, 192 entities).",
+  "frozen_scorers": {
+    "dinov2_vits14": "DINOv2 ViT-S/14 k-NN memory score (Oquab et al., TMLR 2024)",
+    "wide_resnet50_2": "WideResNet-50-2 patch memory score (Zagoruyko & Komodakis, BMVC 2016)",
+    "efficientad": "EfficientAD anomaly score (Batzner et al., WACV 2024)",
+    "iforest": "Isolation Forest (Liu et al., ICDM 2008)",
+    "mahalanobis_pca": "PCA-whitened Mahalanobis distance",
+    "ecod": "Empirical Cumulative Distribution Functions for Outlier Detection (Li et al., IEEE TKDE 2023)"
+  },
+  "datasets": [
+    {
+      "key": "AeBAD_S",
+      "name": "AeBAD-S",
+      "role": "Main",
+      "physical_sources": 1,
+      "entities": 24,
+      "split_protocol": "IID_IMAGE_SPLIT",
+      "scorers": [
+        "dinov2_vits14",
+        "wide_resnet50_2"
+      ],
+      "official_url": "https://github.com/zhangzilongc/MMR",
+      "doi": "https://doi.org/10.1016/j.compind.2023.103990",
+      "citation": "Zhang et al. (2023), Computers in Industry 151:103990",
+      "upstream_license_note": "Public academic release; verify upstream repository terms before commercial redistribution."
+    },
+    {
+      "key": "CICIoMT2024",
+      "name": "CICIoMT2024",
+      "role": "Main",
+      "physical_sources": 1,
+      "entities": 18,
+      "split_protocol": "CHRONOLOGICAL_BLOCK_SPLIT (plus constructed temporal stream)",
+      "scorers": [
+        "iforest",
+        "mahalanobis_pca",
+        "ecod"
+      ],
+      "official_url": "https://www.unb.ca/cic/datasets/iomt-dataset-2024.html",
+      "doi": "https://doi.org/10.1016/j.iot.2024.101351",
+      "citation": "Dadkhah et al. (2024), Internet of Things 28:101351",
+      "upstream_license_note": "Canadian Institute for Cybersecurity (UNB) academic/research terms."
+    },
+    {
+      "key": "MVTec_AD_2",
+      "name": "MVTec AD 2",
+      "role": "Main",
+      "physical_sources": 4,
+      "entities": 60,
+      "split_protocol": "IID_IMAGE_SPLIT",
+      "scorers": [
+        "dinov2_vits14",
+        "wide_resnet50_2",
+        "efficientad"
+      ],
+      "official_url": "https://www.mvtec.com/company/research/datasets/mvtec-ad-2",
+      "doi": "https://doi.org/10.1007/s11263-026-02743-0",
+      "citation": "Heckler-Kram et al. (2026), International Journal of Computer Vision 134(4):175",
+      "upstream_license_note": "CC BY-NC-SA 4.0 (non-commercial research use; raw images are not redistributed here)."
+    },
+    {
+      "key": "PAMAP2",
+      "name": "PAMAP2",
+      "role": "Main",
+      "physical_sources": 4,
+      "entities": 12,
+      "split_protocol": "CHRONOLOGICAL_BLOCK_SPLIT",
+      "scorers": [
+        "iforest",
+        "mahalanobis_pca",
+        "ecod"
+      ],
+      "official_url": "https://archive.ics.uci.edu/dataset/231/pamap2+physical+activity+monitoring",
+      "doi": "https://doi.org/10.1109/ISWC.2012.13",
+      "citation": "Reiss and Stricker (2012), ISWC, pp. 108-109",
+      "upstream_license_note": "UCI Machine Learning Repository public benchmark (de-identified subject IDs; no raw physiological signals redistributed)."
+    },
+    {
+      "key": "causRCA",
+      "name": "causRCA",
+      "role": "Main",
+      "physical_sources": 1,
+      "entities": 18,
+      "split_protocol": "DISJOINT_RUN_SPLIT",
+      "scorers": [
+        "iforest",
+        "mahalanobis_pca",
+        "ecod"
+      ],
+      "official_url": "https://doi.org/10.5281/zenodo.15876410",
+      "doi": "https://doi.org/10.1016/j.procir.2025.09.010",
+      "citation": "Mehling et al. (2026), Procedia CIRP 139:114-120; Zenodo v1.0.0 (2025)",
+      "upstream_license_note": "Zenodo open research dataset (v1.0.0)."
+    },
+    {
+      "key": "mTSBench",
+      "name": "mTSBench",
+      "role": "Main",
+      "physical_sources": 5,
+      "entities": 15,
+      "split_protocol": "CHRONOLOGICAL_BLOCK_SPLIT (plus native continuous stream)",
+      "scorers": [
+        "iforest",
+        "mahalanobis_pca",
+        "ecod"
+      ],
+      "official_url": "https://openreview.net/forum?id=8LfB8HD1WU",
+      "doi": "https://openreview.net/forum?id=8LfB8HD1WU",
+      "citation": "Zhou et al. (2026), TMLR; constituent series: CalIt2 (Ihler et al., 2006), Room Occupancy (Candanedo & Feldheim, 2016), Genesis (von Birgelen & Niggemann, 2018), GECCO (Moritz et al., 2018), Metro (Hogue, 2019)",
+      "upstream_license_note": "Public benchmark suite; constituent series retain their original UCI/Zenodo/ACM attribution terms."
+    },
+    {
+      "key": "SKAB",
+      "name": "SKAB",
+      "role": "Main",
+      "physical_sources": 1,
+      "entities": 9,
+      "split_protocol": "DISJOINT_RUN_SPLIT (plus native continuous stream)",
+      "scorers": [
+        "iforest",
+        "mahalanobis_pca",
+        "ecod"
+      ],
+      "official_url": "https://github.com/waico/SKAB",
+      "doi": "https://doi.org/10.34740/KAGGLE/DSV/1693952",
+      "citation": "Katser and Kozitsin (2020), Kaggle / Skoltech Anomaly Benchmark",
+      "upstream_license_note": "GPL-3.0 (upstream SKAB repository)."
+    },
+    {
+      "key": "MPDD",
+      "name": "MPDD",
+      "role": "Control (No-Shift)",
+      "physical_sources": 1,
+      "entities": 12,
+      "split_protocol": "IID_IMAGE_SPLIT",
+      "scorers": [
+        "dinov2_vits14",
+        "wide_resnet50_2"
+      ],
+      "official_url": "https://github.com/stepanje/MPDD",
+      "doi": "https://doi.org/10.1109/ICUMT54235.2021.9631567",
+      "citation": "Jezek et al. (2021), ICUMT, pp. 66-71",
+      "upstream_license_note": "Public academic benchmark; verify upstream GitHub terms for redistribution."
+    },
+    {
+      "key": "VisA",
+      "name": "VisA",
+      "role": "Control (Illumination)",
+      "physical_sources": 1,
+      "entities": 24,
+      "split_protocol": "IID_IMAGE_SPLIT",
+      "scorers": [
+        "dinov2_vits14",
+        "wide_resnet50_2"
+      ],
+      "official_url": "https://github.com/amazon-science/spot-diff",
+      "doi": "https://doi.org/10.1007/978-3-031-20056-4_23",
+      "citation": "Zou et al. (2022), ECCV, LNCS 13690, pp. 392-408",
+      "upstream_license_note": "CC BY 4.0 (AWS Open Data / Amazon Science)."
+    }
+  ]
+}
